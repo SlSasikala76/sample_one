@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="5" tests="5" time="0.15119">
+    <testcase classname="To create account in facebook" name="To create valid facebook account" time="0.102597">
+        <skipped><![CDATA[Given To launch chrome browser..............................................undefined
+When To open facebook application...........................................undefined
+And To click create new account button......................................undefined
+And To fill firstname.......................................................undefined
+And To fill surname.........................................................undefined
+And to fill moblie number...................................................undefined
+And To fill the password....................................................undefined
+And To click submit button..................................................undefined
+Then To close the page......................................................undefined
+]]></skipped>
+    </testcase>
+    <testcase classname="Facebook loginn Functionality" name="To login facebook valid username and valid password" time="0.009121">
+        <skipped><![CDATA[Given To configure the chrome browser.......................................undefined
+When To launch the facebook web application.................................undefined
+And To fill the username on email textbox...................................undefined
+And To fill the password on password textbox................................undefined
+And To click login button...................................................undefined
+Then To close the facebook application......................................undefined
+]]></skipped>
+    </testcase>
+    <testcase classname="Facebook account Login functionality" name="To login vaild and invalid crendentails" time="0.021115">
+        <skipped><![CDATA[Given To open chrome application............................................undefined
+When To launch facebook url.................................................undefined
+And To fill valid and invalid "sasi@gmail.com" on email textbox.............undefined
+And To fill vaild and invalid"asd@123" on password textbox..................undefined
+And To tap the login button.................................................undefined
+Then To close the entire browser............................................undefined
+]]></skipped>
+    </testcase>
+    <testcase classname="Facebook account Login functionality" name="To login vaild and invalid crendentails 2" time="0.009531">
+        <skipped><![CDATA[Given To open chrome application............................................undefined
+When To launch facebook url.................................................undefined
+And To fill valid and invalid "Meena@gamil.com" on email textbox............undefined
+And To fill vaild and invalid"ghj@123" on password textbox..................undefined
+And To tap the login button.................................................undefined
+Then To close the entire browser............................................undefined
+]]></skipped>
+    </testcase>
+    <testcase classname="Facebook account Login functionality" name="To login vaild and invalid crendentails 3" time="0.008826">
+        <skipped><![CDATA[Given To open chrome application............................................undefined
+When To launch facebook url.................................................undefined
+And To fill valid and invalid "sita@gmail.com" on email textbox.............undefined
+And To fill vaild and invalid"asdf@678" on password textbox.................undefined
+And To tap the login button.................................................undefined
+Then To close the entire browser............................................undefined
+]]></skipped>
+    </testcase>
+</testsuite>
